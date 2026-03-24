@@ -1,0 +1,128 @@
+ 
+ 
+:root {
+    --primary-color: #4CAF50;
+    --secondary-color: #2E7D32;
+    --bg-color: #f4f4f4;
+    --text-color: #333;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* NAV */
+nav {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    background: var(--primary-color);
+    padding: 20px;
+}
+
+nav a {
+    display: block;
+    color: white;
+    margin: 10px 0;
+    text-decoration: none;
+    padding: 8px;
+}
+
+nav a:hover {
+    background: white;
+    color: var(--primary-color);
+}
+
+/* LAYOUT */
+section, header, footer {
+    margin-left: 220px;
+    padding: 40px;
+}
+
+/* HERO */
+#hero {
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    color: white;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: white;
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* EXPERIENCE */
+article {
+    margin-bottom: 20px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid var(--primary-color);
+    outline: none;
+}
+
+button {
+    padding: 10px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--secondary-color);
+}
+
+/* FOOTER */
+footer {
+    background: #ddd;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        position: relative;
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    section, header, footer {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    form {
+        width: 100%;
+    }
+}
+
